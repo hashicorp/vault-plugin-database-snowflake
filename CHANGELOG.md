@@ -1,11 +1,3 @@
-## Unreleased
-
-* go: resolve GHSA-qqj6-54q6-cxv6 (GO-2026-6665) by upgrading github.com/snowflakedb/gosnowflake to v2.2.0 (module path is now `/v2`)
-* go: resolve GO-2026-6888 by upgrading github.com/andybalholm/brotli to v1.2.7
-
-CHANGES:
-* The deprecated `insecureMode` and `disableTelemetry` parameters in `connection_url` are no longer honored by the Snowflake driver (gosnowflake v2) and are silently ignored. Use `disableOCSPChecks=true` instead of `insecureMode=true`, and the `CLIENT_TELEMETRY_ENABLED` session parameter instead of `disableTelemetry`.
-
 ## v0.17.1
 ### October 23, 2026
 
